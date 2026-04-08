@@ -16,6 +16,10 @@
     "skipLibCheck": true,
     "strict": true,
     "target": "es2022",
-    "customConditions": ["@org/source"]
+    "baseUrl": ".",
+    "customConditions": ["@org/source"],
+    "paths": {
+      "@neocore/react": ["libs/neocore-react/src/index.ts"]
+    }
   }
 }
